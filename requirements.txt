@@ -1,0 +1,8 @@
+torch
+torchvision
+transformers
+opencv-python
+facenet-pytorch
+pillow
+streamlit
+numpy
